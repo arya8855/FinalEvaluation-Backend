@@ -19,7 +19,7 @@ connectDB();
 
 const allowedOrigins = [
   'https://restaurant-frontend-nine-lovat.vercel.app',
-  'http://localhost:5174',
+  'https://user-frontend-henna-zeta.vercel.app',
 ];
 
 app.use(
