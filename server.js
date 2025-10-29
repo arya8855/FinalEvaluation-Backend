@@ -18,7 +18,7 @@ const orderRoutes = require('./routes/orderRoutes');
 connectDB();
 
 const allowedOrigins = [
-  'http://localhost:5173',
+  'https://restaurant-frontend-nine-lovat.vercel.app/',
   'http://localhost:5174',
 ];
 
